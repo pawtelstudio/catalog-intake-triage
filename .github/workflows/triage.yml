@@ -1,0 +1,38 @@
+name: Triage the queue
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      as_of:
+        description: Snapshot time with timezone
+        default: "2026-12-04T12:00:00Z"
+
+permissions:
+  contents: read
+
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      AS_OF: ${{ inputs.as_of || '2026-12-04T12:00:00Z' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Run the tests
+        run: python -B -m unittest discover -s tests -v
+      - name: Build the review queue
+        run: python -B triage.py --input data/submissions.csv --as-of "$AS_OF" --out runs/queue
+      - name: Show the urgent records
+        run: python -B summary.py runs/queue/report.json >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: review-queue
+          path: runs/queue
+          if-no-files-found: error

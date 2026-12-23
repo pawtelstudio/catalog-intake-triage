@@ -1,0 +1,716 @@
+{
+  "demo": true,
+  "rule_version": "1.1",
+  "snapshot_utc": "2026-12-04T12:00:00Z",
+  "unit": "input records, including duplicates",
+  "summary": {
+    "rows_total": 20,
+    "distinct_nonempty_submission_ids": 19,
+    "duplicate_id_groups": 1,
+    "by_status": {
+      "data_review": 11,
+      "rights_review": 1,
+      "awaiting_creator": 2,
+      "qa_rework": 1,
+      "qa_review": 2,
+      "ready_for_catalog": 3
+    },
+    "by_priority": {
+      "P1": 4,
+      "P2": 5,
+      "P3": 8,
+      "UNASSESSED": 3
+    },
+    "overdue_rows": 1,
+    "urgent_ready_for_catalog_rows": 1,
+    "rows_with_multiple_blockers": 2
+  },
+  "records": [
+    {
+      "record_number": 2,
+      "submission_id": "SUB-002",
+      "creator_ref": "CRE-002",
+      "title": "Signal icons",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-04T15:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "not_reviewed",
+      "status": "qa_review",
+      "priority": "P1",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 3.0,
+      "overdue": false,
+      "proposed_team": "Quality Review",
+      "issues": [],
+      "blockers": [
+        {
+          "code": "qa_not_reviewed",
+          "detail": "QA has not been reviewed.",
+          "proposed_team": "Quality Review",
+          "next_action": "Inspect the submitted samples when available."
+        }
+      ],
+      "rationale": "The supplied QA status still requires human assessment.",
+      "next_action": "Ask Quality Review to inspect the submitted samples.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 3,
+      "submission_id": "SUB-003",
+      "creator_ref": "CRE-003",
+      "title": "Quiet geometry",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-04T10:00:00Z",
+      "rights_status": "pending",
+      "qa_status": "pass",
+      "status": "awaiting_creator",
+      "priority": "P1",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": -2.0,
+      "overdue": true,
+      "proposed_team": "Creator Support",
+      "issues": [],
+      "blockers": [
+        {
+          "code": "rights_declaration_pending",
+          "detail": "Rights declaration is pending.",
+          "proposed_team": "Creator Support",
+          "next_action": "Obtain the rights declaration."
+        }
+      ],
+      "rationale": "Waiting for rights declaration.",
+      "next_action": "Ask Creator Support to obtain rights declaration.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 5,
+      "submission_id": "SUB-005",
+      "creator_ref": "CRE-005",
+      "title": "Forest marks",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-04T14:00:00Z",
+      "rights_status": "disputed",
+      "qa_status": "pass",
+      "status": "rights_review",
+      "priority": "P1",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 2.0,
+      "overdue": false,
+      "proposed_team": "Rights Review",
+      "issues": [],
+      "blockers": [
+        {
+          "code": "rights_disputed",
+          "detail": "A rights dispute is recorded.",
+          "proposed_team": "Rights Review",
+          "next_action": "Keep on hold and assess the dispute."
+        }
+      ],
+      "rationale": "A rights dispute is recorded; a human review is required.",
+      "next_action": "Keep on hold and ask Rights Review to assess the dispute.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 15,
+      "submission_id": "SUB-015",
+      "creator_ref": "CRE-015",
+      "title": "Mosaic panels",
+      "category": "illustration",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-04T13:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "ready_for_catalog",
+      "priority": "P1",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 1.0,
+      "overdue": false,
+      "proposed_team": "Catalog Operations",
+      "issues": [],
+      "blockers": [],
+      "rationale": "Metadata complete; rights declared and a QA pass supplied.",
+      "next_action": "Perform the final human catalog check; do not auto-publish.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 4,
+      "submission_id": "SUB-004",
+      "creator_ref": "CRE-004",
+      "title": "Slide essentials",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T08:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "fail",
+      "status": "qa_rework",
+      "priority": "P2",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 20.0,
+      "overdue": false,
+      "proposed_team": "Quality Review",
+      "issues": [],
+      "blockers": [
+        {
+          "code": "qa_failed",
+          "detail": "The supplied QA result is fail.",
+          "proposed_team": "Quality Review",
+          "next_action": "Specify corrections and arrange a new quality check."
+        }
+      ],
+      "rationale": "The supplied QA result is fail; urgency cannot override it.",
+      "next_action": "Ask Quality Review to specify corrections and arrange a new check.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 6,
+      "submission_id": "SUB-006",
+      "creator_ref": "CRE-006",
+      "title": "Line fragments",
+      "category": "",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-04T19:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "P2",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 7.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "missing_category",
+          "detail": "Required field is empty: category"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "missing_category",
+          "detail": "Required field is empty: category",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 10,
+      "submission_id": "SUB-010",
+      "creator_ref": "CRE-010",
+      "title": "Soft gradients",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-04T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "P2",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 6.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "duplicate_id",
+          "detail": "This identifier appears in more than one input record"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "duplicate_id",
+          "detail": "This identifier appears in more than one input record",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 11,
+      "submission_id": "SUB-010",
+      "creator_ref": "CRE-011",
+      "title": "Soft gradients revision",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-04T19:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "fail",
+      "status": "data_review",
+      "priority": "P2",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 7.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "duplicate_id",
+          "detail": "This identifier appears in more than one input record"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "duplicate_id",
+          "detail": "This identifier appears in more than one input record",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        },
+        {
+          "code": "qa_failed",
+          "detail": "The supplied QA result is fail.",
+          "proposed_team": "Quality Review",
+          "next_action": "Specify corrections and arrange a new quality check."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 20,
+      "submission_id": "SUB-020",
+      "creator_ref": "CRE-020",
+      "title": "Rounded labels",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T08:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "ready_for_catalog",
+      "priority": "P2",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 20.0,
+      "overdue": false,
+      "proposed_team": "Catalog Operations",
+      "issues": [],
+      "blockers": [],
+      "rationale": "Metadata complete; rights declared and a QA pass supplied.",
+      "next_action": "Perform the final human catalog check; do not auto-publish.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 1,
+      "submission_id": "SUB-001",
+      "creator_ref": "CRE-001",
+      "title": "Paper garden",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "ready_for_catalog",
+      "priority": "P3",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Catalog Operations",
+      "issues": [],
+      "blockers": [],
+      "rationale": "Metadata complete; rights declared and a QA pass supplied.",
+      "next_action": "Perform the final human catalog check; do not auto-publish.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 8,
+      "submission_id": "SUB-008",
+      "creator_ref": "CRE-008",
+      "title": "Studio tiles",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "excellent",
+      "status": "data_review",
+      "priority": "P3",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "invalid_qa_status",
+          "detail": "Unrecognized value in qa_status"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "invalid_qa_status",
+          "detail": "Unrecognized value in qa_status",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 9,
+      "submission_id": "SUB-009",
+      "creator_ref": "CRE-009",
+      "title": "Small symbols",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "P3",
+      "asset_count": null,
+      "sample_count": 2,
+      "asset_count_input": "three",
+      "sample_count_input": "2",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "invalid_asset_count",
+          "detail": "Count must be a non-negative whole number"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "invalid_asset_count",
+          "detail": "Count must be a non-negative whole number",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 14,
+      "submission_id": "SUB-014",
+      "creator_ref": "CRE-014",
+      "title": "Paper motion",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "not_reviewed",
+      "status": "awaiting_creator",
+      "priority": "P3",
+      "asset_count": 8,
+      "sample_count": 0,
+      "asset_count_input": "8",
+      "sample_count_input": "0",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Creator Support",
+      "issues": [],
+      "blockers": [
+        {
+          "code": "no_samples",
+          "detail": "No samples were supplied.",
+          "proposed_team": "Creator Support",
+          "next_action": "Obtain at least one sample for review."
+        },
+        {
+          "code": "qa_not_reviewed",
+          "detail": "QA has not been reviewed.",
+          "proposed_team": "Quality Review",
+          "next_action": "Inspect the submitted samples when available."
+        }
+      ],
+      "rationale": "Waiting for at least one sample.",
+      "next_action": "Ask Creator Support to obtain at least one sample.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 16,
+      "submission_id": "SUB-016",
+      "creator_ref": "CRE-016",
+      "title": "Simple stories",
+      "category": "slide_template",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "needs_review",
+      "status": "qa_review",
+      "priority": "P3",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Quality Review",
+      "issues": [],
+      "blockers": [
+        {
+          "code": "qa_needs_review",
+          "detail": "The supplied QA status requires review.",
+          "proposed_team": "Quality Review",
+          "next_action": "Complete the required quality review."
+        }
+      ],
+      "rationale": "The supplied QA status still requires human assessment.",
+      "next_action": "Ask Quality Review to inspect the submitted samples.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 17,
+      "submission_id": "SUB-017",
+      "creator_ref": "CRE-017",
+      "title": "Grid accents",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "P3",
+      "asset_count": 1,
+      "sample_count": 2,
+      "asset_count_input": "1",
+      "sample_count_input": "2",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "sample_count_exceeds_assets",
+          "detail": "Samples cannot outnumber assets"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "sample_count_exceeds_assets",
+          "detail": "Samples cannot outnumber assets",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 18,
+      "submission_id": "SUB-018",
+      "creator_ref": "CRE-018",
+      "title": "Arc textures",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "unknown",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "P3",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "invalid_rights_status",
+          "detail": "Unrecognized value in rights_status"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "invalid_rights_status",
+          "detail": "Unrecognized value in rights_status",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 19,
+      "submission_id": "SUB-019",
+      "creator_ref": "CRE-019",
+      "title": "",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "P3",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": 30.0,
+      "overdue": false,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "missing_title",
+          "detail": "Required field is empty: title"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "missing_title",
+          "detail": "Required field is empty: title",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 7,
+      "submission_id": "SUB-007",
+      "creator_ref": "CRE-007",
+      "title": "Open shapes",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "UNASSESSED",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": null,
+      "overdue": null,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "missing_target_at",
+          "detail": "Required field is empty: target_at"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "missing_target_at",
+          "detail": "Required field is empty: target_at",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 12,
+      "submission_id": "SUB-012",
+      "creator_ref": "CRE-012",
+      "title": "Canvas forms",
+      "category": "icon_set",
+      "received_at": "2026-12-03T10:00:00Z",
+      "target_at": "2026-12-02T10:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "UNASSESSED",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": null,
+      "overdue": null,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "contradictory_times",
+          "detail": "Target occurs before receipt"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "contradictory_times",
+          "detail": "Target occurs before receipt",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    },
+    {
+      "record_number": 13,
+      "submission_id": "SUB-013",
+      "creator_ref": "CRE-013",
+      "title": "Fresh icons",
+      "category": "icon_set",
+      "received_at": "2026-12-04T13:00:00Z",
+      "target_at": "2026-12-05T18:00:00Z",
+      "rights_status": "declared",
+      "qa_status": "pass",
+      "status": "data_review",
+      "priority": "UNASSESSED",
+      "asset_count": 8,
+      "sample_count": 2,
+      "asset_count_input": "8",
+      "sample_count_input": "2",
+      "hours_to_target": null,
+      "overdue": null,
+      "proposed_team": "Intake Operations",
+      "issues": [
+        {
+          "code": "future_receipt",
+          "detail": "Receipt occurs after the selected snapshot"
+        }
+      ],
+      "blockers": [
+        {
+          "code": "future_receipt",
+          "detail": "Receipt occurs after the selected snapshot",
+          "proposed_team": "Intake Operations",
+          "next_action": "Resolve this data issue, then rerun the snapshot."
+        }
+      ],
+      "rationale": "Metadata needs correction; no readiness decision can be made.",
+      "next_action": "Resolve the listed data issues, then rerun the snapshot.",
+      "publication_authorized": false
+    }
+  ]
+}

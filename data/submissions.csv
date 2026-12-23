@@ -1,0 +1,21 @@
+submission_id,creator_ref,title,category,received_at,target_at,asset_count,sample_count,rights_status,qa_status,notes
+SUB-001,CRE-001,Paper garden,icon_set,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,8,2,declared,pass,Invented demonstration record.
+SUB-002,CRE-002,Signal icons,icon_set,2026-12-03T10:00:00Z,2026-12-04T15:00:00Z,8,2,declared,not_reviewed,Invented demonstration record.
+SUB-003,CRE-003,Quiet geometry,icon_set,2026-12-03T10:00:00Z,2026-12-04T10:00:00Z,8,2,pending,pass,Invented demonstration record.
+SUB-004,CRE-004,Slide essentials,icon_set,2026-12-03T10:00:00Z,2026-12-05T08:00:00Z,8,2,declared,fail,Invented demonstration record.
+SUB-005,CRE-005,Forest marks,icon_set,2026-12-03T10:00:00Z,2026-12-04T14:00:00Z,8,2,disputed,pass,Invented demonstration record.
+SUB-006,CRE-006,Line fragments,,2026-12-03T10:00:00Z,2026-12-04T19:00:00Z,8,2,declared,pass,Invented demonstration record.
+SUB-007,CRE-007,Open shapes,icon_set,2026-12-03T10:00:00Z,,8,2,declared,pass,Invented demonstration record.
+SUB-008,CRE-008,Studio tiles,icon_set,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,8,2,declared,excellent,Invented demonstration record.
+SUB-009,CRE-009,Small symbols,icon_set,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,three,2,declared,pass,Invented demonstration record.
+SUB-010,CRE-010,Soft gradients,icon_set,2026-12-03T10:00:00Z,2026-12-04T18:00:00Z,8,2,declared,pass,Invented demonstration record.
+SUB-010,CRE-011,Soft gradients revision,icon_set,2026-12-03T10:00:00Z,2026-12-04T19:00:00Z,8,2,declared,fail,Invented demonstration record.
+SUB-012,CRE-012,Canvas forms,icon_set,2026-12-03T10:00:00Z,2026-12-02T10:00:00Z,8,2,declared,pass,Invented demonstration record.
+SUB-013,CRE-013,Fresh icons,icon_set,2026-12-04T13:00:00Z,2026-12-05T18:00:00Z,8,2,declared,pass,Invented demonstration record.
+SUB-014,CRE-014,Paper motion,icon_set,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,8,0,declared,not_reviewed,Invented demonstration record.
+SUB-015,CRE-015,Mosaic panels,illustration,2026-12-03T10:00:00Z,2026-12-04T13:00:00Z,8,2,declared,pass,Invented demonstration record.
+SUB-016,CRE-016,Simple stories,slide_template,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,8,2,declared,needs_review,Invented demonstration record.
+SUB-017,CRE-017,Grid accents,icon_set,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,1,2,declared,pass,Invented demonstration record.
+SUB-018,CRE-018,Arc textures,icon_set,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,8,2,unknown,pass,Invented demonstration record.
+SUB-019,CRE-019,,icon_set,2026-12-03T10:00:00Z,2026-12-05T18:00:00Z,8,2,declared,pass,Invented demonstration record.
+SUB-020,CRE-020,Rounded labels,icon_set,2026-12-03T10:00:00Z,2026-12-05T08:00:00Z,8,2,declared,pass,Invented demonstration record.
